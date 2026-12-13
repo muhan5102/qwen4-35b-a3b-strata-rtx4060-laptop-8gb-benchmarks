@@ -1,0 +1,69 @@
+{
+  "engine": {
+    "version": "0.1.79",
+    "backend": "cuda",
+    "cuda": "13.0",
+    "platform": "windows-x86_64",
+    "filename": "strata.exe",
+    "bytes": 248361984,
+    "sha256": "ecf8efc4d11e4a7799895ac23f958cbcfb02744642ea7df308c6be6bb1656154"
+  },
+  "source": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "revision": "d1875049ba9425a0ba3f5bedda092bf4e8c743a1",
+  "common": {
+    "expert-profile-40x256.bin": "2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c"
+  },
+  "models": {
+    "iq4": {
+      "tier": "UD-IQ4_XS",
+      "shards": [
+        {
+          "bytes": 20516282464,
+          "sha256": "7cfc30e5159a67346061c2084cf4e65f068b2b0ad17c12f255903767acdf317f"
+        },
+        {
+          "bytes": 11520258240,
+          "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+        }
+      ],
+      "draft": {
+        "dense.bin": "48992cb3489fb0d6a38f031740411fc1a78c032ff8a5e31ace6ea1229173c247",
+        "experts.bin": "35555b78024809eedfd0baaddb88f387c30519c8318e14da246c2b84d9481af5"
+      }
+    },
+    "q2": {
+      "tier": "UD-Q2_K_XL",
+      "shards": [
+        {
+          "bytes": 16161538144,
+          "sha256": "3ab905d27f14f94ec895c537f969e1989ec7c5901967f9047c24c5a74399ad13"
+        },
+        {
+          "bytes": 11520258240,
+          "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+        }
+      ],
+      "draft": {
+        "dense.bin": "cb512f573d974727a837ff88e91bc34069fe51882e778d8618a97375dea05bea",
+        "experts.bin": "c123e97c0b9d763cb3954f72882f55e6d3319ca54f586571283e834df0298f4b",
+        "dense.txt": "e6be583a122872803dd3c02b476ca5a31de32e9c3a882c254b43a5d8830aad83",
+        "experts.txt": "3e4feb5c22de67a3f02049bec1491167d15d1ffb9e490428e4088e2c4d210ad1"
+      },
+      "mtp_patch": {
+        "revision": "4506910f25535c114bb2139213518677e6c1335e",
+        "file": "mtp_patch/UD-Q2_K_XL-mtp-20261207.bin",
+        "sha256": "45dbc326972eb944bdfa140ff55c6bdd979be5ed687534c85276419d8a3fbe53",
+        "applier": "mtp_patch/apply_mtp_patch.py",
+        "applier_sha256": "2d77b6fdf0aaa6b71f363d428fc1ad1e416d47f290d891e9546baf4b7dfc6346",
+        "patched_shard_sha256": "d0ddbf1635bbb9fc23172aeb1d9782d3634bab620a6869268a13f3fe01218339"
+      }
+    }
+  },
+  "tokenizer": {
+    "vocab.json": "4ba64f0332abcfb0b600b7df1537d1e836e68009d5fb7cdb77339738dc6365c4",
+    "merges.txt": "080cf95432173729d160346b7882bd2a644b07f7a3813a3eb73f4e66787bfde9",
+    "token_type.json": "4b6efcb1612066847b5ad7522d44908d311484f022bd521f470daa621c29db36",
+    "tokenizer.json": "3fb7a67360ce4d41c7092eb6411f8f4925bed65ea99cbe57ed19f2ffe4ae7ea5",
+    "chat_template.jinja": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+  }
+}
