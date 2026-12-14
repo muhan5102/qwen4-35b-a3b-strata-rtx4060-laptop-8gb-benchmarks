@@ -115,6 +115,8 @@ $Reply.choices[0].message.content
 
 ## 4. 对照实测
 
+12 月 14 日的正式成绩来自 Strata Desktop 原生聊天，而非上面的兼容接口。见 [新版测速题目、合成材料与执行顺序](reproduce-desktop-speed.md)。
+
 同一材料、同一题目、相同的思考和工具设置。分别记录首字等待、整轮生成速度、已复用 token；冷读和续问分开。长输入装得下不等于找得准，测试时在材料开头、中部和末尾放置能逐项核对的值。
 
-[完整报告](report.html) · [参数取舍与排查](tradeoffs.md) · [IQ4 参数](../profiles/iq4.json) · [Q2 参数](../profiles/q2.json)
+[完整报告](desktop-128k-report.html) · [数据口径](benchmark-data.md) · [旧报告](report.html) · [参数取舍与排查](tradeoffs.md) · [IQ4 参数](../profiles/iq4.json) · [Q2 参数](../profiles/q2.json)
