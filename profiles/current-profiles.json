@@ -1,0 +1,110 @@
+[
+  {
+    "model": "qwen4-sc117-ud-iq4_xs",
+    "engine": "0.1.89 CUDA13",
+    "args": {
+      "--max-context": "131072",
+      "--expert-cache": "2000",
+      "--resident-budget-gib": "12",
+      "--prefill": "4096",
+      "--kv": "q4_0",
+      "--kv-resident": "8192",
+      "--pool-workers": "7",
+      "--spec": "5",
+      "--draft-cap": "5",
+      "--draft-conf": "0.65",
+      "--adapt-async": "1",
+      "--adapt-every": "8",
+      "--conversation-cache-mib": "768",
+      "--conversation-cache-slots": "2",
+      "--conversation-cache-min-free-mib": "2048",
+      "--vram-reserve-mib": "128"
+    },
+    "ple_location": "Secondary physical NVMe SSD (shared byte-identical shard)",
+    "ple_sync_submit": true,
+    "env": {
+      "STRATA_FILE_RELEASE": "1",
+      "STRATA_UNBUFFERED_LOAD": "0"
+    }
+  },
+  {
+    "model": "qwen4-sc117-ud-iq4_xs-256k",
+    "engine": "0.1.89 CUDA13",
+    "args": {
+      "--max-context": "262144",
+      "--expert-cache": "2000",
+      "--resident-budget-gib": "11.5",
+      "--prefill": "6144",
+      "--kv": "q4_0",
+      "--kv-resident": "8192",
+      "--pool-workers": "7",
+      "--spec": "5",
+      "--draft-cap": "5",
+      "--draft-conf": "0.5",
+      "--adapt-async": "1",
+      "--adapt-every": "8",
+      "--conversation-cache-mib": "768",
+      "--conversation-cache-slots": "2",
+      "--conversation-cache-min-free-mib": "2048",
+      "--vram-reserve-mib": "128"
+    },
+    "ple_location": "Secondary physical NVMe SSD (shared byte-identical shard)",
+    "ple_sync_submit": true,
+    "env": {
+      "STRATA_FILE_RELEASE": "1",
+      "STRATA_UNBUFFERED_LOAD": "0",
+      "STRATA_RAM_ADAPT": "1",
+      "STRATA_DECODE_TIMING": "1"
+    }
+  },
+  {
+    "model": "qwen4-sc117-ud-q2_k_xl",
+    "engine": "0.1.89 CUDA13",
+    "args": {
+      "--max-context": "131072",
+      "--expert-cache": "2758",
+      "--resident-budget-gib": "13",
+      "--prefill": "8192",
+      "--kv": "q4_0",
+      "--kv-resident": "8192",
+      "--pool-workers": "7",
+      "--spec": "6",
+      "--draft-cap": "6",
+      "--draft-conf": "0.5",
+      "--adapt-every": "8",
+      "--conversation-cache-mib": "768",
+      "--conversation-cache-slots": "2",
+      "--conversation-cache-min-free-mib": "2048",
+      "--vram-reserve-mib": "256"
+    },
+    "ple_location": "Secondary physical NVMe SSD (shared byte-identical shard)",
+    "ple_sync_submit": true,
+    "env": {
+      "STRATA_RAM_ADAPT": "1"
+    }
+  },
+  {
+    "model": "qwen4-sc117-ud-q2_k_xl-256k",
+    "engine": "0.1.89 CUDA13",
+    "args": {
+      "--max-context": "262144",
+      "--expert-cache": "2758",
+      "--resident-budget-gib": "13",
+      "--prefill": "8192",
+      "--kv": "int8",
+      "--kv-resident": "16384",
+      "--pool-workers": "7",
+      "--spec": "6",
+      "--draft-cap": "6",
+      "--draft-conf": "0.65",
+      "--adapt-every": "8",
+      "--conversation-cache-mib": "768",
+      "--conversation-cache-slots": "2",
+      "--conversation-cache-min-free-mib": "2048",
+      "--vram-reserve-mib": "256"
+    },
+    "ple_location": "Secondary physical NVMe SSD (shared byte-identical shard)",
+    "ple_sync_submit": true,
+    "env": {}
+  }
+]

@@ -1,3 +1,26 @@
+# 8 GB 显存跑 Qwen4-35B-A3B · Strata 四档实测
+
+Windows · RTX 4060 Laptop 8 GB · 32 GB RAM · Desktop 0.2.37 · CUDA 13 引擎 0.1.89 · DFlash2
+
+**12 月 22 日更新**　日常默认 IQ4 256K。需要长文吞吐时可试 Q2 256K，当前使用 INT8 KV。两套 128K 档和 IQ4 256K 继续使用 Q4_0 KV。四档共享第二块物理 SSD 上的同字节 PLE 分片。
+
+这次先追查生成中途掉到 17–21 tok/s 的原因。对应窗口的读延迟从约 0.3 ms 升到 32–35 ms。换盘后 42 次合成请求最低 **57.62 tok/s**，stage 最高 **0.52 ms**。样本包含 36 次现用配置和 6 次 Q4 对照，不能据此判断原盘损坏或问题永久消失。
+
+## 四档配置与实测
+
+![四档配置](docs/update-1222/01-profiles.png)
+
+![测试速度](docs/update-1222/02-speed.png)
+
+![INT8 同题对照](docs/update-1222/03-kv.png)
+
+![换盘前后](docs/update-1222/04-ssd.png)
+
+[调优复盘与复测方法](docs/tuning-1222.md) · [离线复盘](docs/tuning-1222.html) · [四档参数](profiles/current-profiles.json) · [合成逐轮数据](data/tuning-1222.csv)
+
+<details>
+<summary>展开 12 月 14 日正式版归档（旧配置及历史数据）</summary>
+
 # Qwen4-35B-A3B · Strata 双 128K 推理实测
 
 在 **RTX 4060 Laptop 8 GB + 32 GB RAM** 的 Windows 笔记本上，比较两套可日用的 128K 配置，并留下可核对的数据和可照着配置的步骤。
@@ -146,3 +169,5 @@ IQ4 约 115K 冷读计入 2 次正式轮和 4 次零复用补测，严格通过 
 感谢 Qwen 团队发布 [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)，感谢 [SC117](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) 提供本次实测使用的 UD-IQ4_XS 和 UD-Q2_K_XL 权重，也感谢 [Strata 开发团队](https://github.com/Niko1221/Strata) 提供桌面客户端和推理引擎。
 
 两档参数来自我们在这台笔记本上的反复调试，图表和数据均来自本机实测。
+
+</details>
